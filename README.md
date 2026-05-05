@@ -2,10 +2,9 @@
 
 ## Environment
 
--   macOS Sonoma 14.0
--   Safari 17.0
--   Google Chrome 118.0.5993.117
--   PHP 8.0.30
+-   macOS Tahoe 26.4.1
+-   Safari 26.4
+-   PHP 8.4.20
 
 ## Usage
 

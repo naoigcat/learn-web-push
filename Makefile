@@ -7,16 +7,16 @@ keygen:
 
 .PHONY: composer
 composer:
-	docker run --rm -ti -v $${PWD}:/app composer:2.1.11 composer install
+	docker run --rm -ti -v $${PWD}:/app composer:2.9.7 composer install
 
 .PHONY: fix
 fix:
-	docker run --rm -ti -v $${PWD}:/app composer:2.1.11 vendor/bin/php-cs-fixer fix
+	docker run --rm -ti -v $${PWD}:/app composer:2.9.7 vendor/bin/php-cs-fixer fix
 
 .PHONY: check
 check:
-	docker run --rm -ti -v $${PWD}:/app composer:2.1.11 vendor/bin/php-cs-fixer fix --dry-run --diff
+	docker run --rm -ti -v $${PWD}:/app composer:2.9.7 vendor/bin/php-cs-fixer fix --dry-run --diff
 
 .PHONY: analyze
 analyze:
-	docker run --rm -ti -v $${PWD}:/app composer:2.1.11 vendor/bin/phpstan analyse --verbose --memory-limit=4G
+	docker run --rm -ti -v $${PWD}:/app composer:2.9.7 vendor/bin/phpstan analyse --verbose --memory-limit=4G

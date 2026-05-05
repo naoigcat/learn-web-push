@@ -10,9 +10,10 @@ $finder = PhpCsFixer\Finder::create()
 return (new PhpCsFixer\Config())
     ->setRiskyAllowed(true)
     ->setRules([
-        '@PHP74Migration' => true,
-        '@PHP74Migration:risky' => true,
-        '@PHPUnit84Migration:risky' => true,
+        '@PHP8x4Migration' => true,
+        '@PHP8x4Migration:risky' => true,
         '@PSR12' => true,
+        // Overrides @PHP8x4Migration default; helps editors that misparsed `return new X()->…`.
+        'new_expression_parentheses' => ['use_parentheses' => true],
     ])
     ->setFinder($finder);

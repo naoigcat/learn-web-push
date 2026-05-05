@@ -1,5 +1,11 @@
 {
+    "name": "naoigcat/learn-web-push",
+    "description": "A minimal Web Push learning project.",
+    "license": "MIT",
     "require": {
+        "ext-curl": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
         "php": "^8.4"
     },
     "require-dev": {

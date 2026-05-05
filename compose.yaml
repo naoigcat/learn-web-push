@@ -3,6 +3,10 @@ services:
     build:
       dockerfile_inline: |-
         FROM php:8.4.20-fpm-bookworm
+        RUN apt-get update \
+            && apt-get install -y --no-install-recommends libcurl4-openssl-dev libonig-dev \
+            && docker-php-ext-install curl mbstring \
+            && rm -rf /var/lib/apt/lists/*
         RUN cp /usr/local/etc/php/php.ini-production /usr/local/etc/php/php.ini
     environment:
       TZ: "Asia/Tokyo"

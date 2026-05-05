@@ -3,7 +3,7 @@ self.addEventListener('install', (_event) => {
 });
 
 self.addEventListener('push', (event) => {
-	json = event.data.json();
+	const json = event.data.json();
 	self.registration.showNotification(json.title, {
 		body: json.body,
 		timestamp: json.timestamp,

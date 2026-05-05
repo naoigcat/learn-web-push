@@ -1,6 +1,6 @@
 <?php declare(strict_types=1);
-$server_private = rtrim(file_get_contents('../keys/private.key'));
-$server_public = rtrim(file_get_contents('../keys/public.key'));
+$server_private = rtrim(file_get_contents(__DIR__ . '/../keys/private.key'));
+$server_public = rtrim(file_get_contents(__DIR__ . '/../keys/public.key'));
 
 function base64encode(string $string): string
 {
